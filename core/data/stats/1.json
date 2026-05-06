@@ -1,0 +1,25 @@
+{
+  "date": "2026-05-06",
+  "operations": {
+    "harvest": 18,
+    "water": 1,
+    "weed": 21,
+    "bug": 21,
+    "fertilize": 50,
+    "plant": 18,
+    "steal": 0,
+    "helpWater": 6,
+    "helpWeed": 2,
+    "helpBug": 1,
+    "taskClaim": 0,
+    "sell": 0,
+    "upgrade": 0,
+    "levelUp": 1
+  },
+  "initialState": {
+    "gold": 333242,
+    "exp": 13661,
+    "coupon": 70
+  },
+  "savedAt": 1778046161406
+}

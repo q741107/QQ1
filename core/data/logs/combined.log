@@ -1,0 +1,242 @@
+{"app":"qq-farm-bot","level":"info","message":"admin panel started","module":"admin","port":3007,"timestamp":"2026-05-06T04:39:07.329Z","url":"http://localhost:3007"}
+{"app":"qq-farm-bot","cardInfo":"none","level":"info","message":"登录检查","module":"admin","role":"admin","timestamp":"2026-05-06T04:39:35.932Z","username":"admin"}
+{"app":"qq-farm-bot","ip":"127.0.0.1","level":"info","message":"登录成功","module":"admin","role":"admin","timestamp":"2026-05-06T04:39:35.932Z","username":"admin"}
+{"app":"qq-farm-bot","level":"info","message":"admin panel started","module":"admin","port":3007,"timestamp":"2026-05-06T04:50:38.611Z","url":"http://localhost:3007"}
+{"app":"qq-farm-bot","cardInfo":"none","level":"info","message":"登录检查","module":"admin","role":"admin","timestamp":"2026-05-06T04:51:30.169Z","username":"admin"}
+{"app":"qq-farm-bot","ip":"127.0.0.1","level":"info","message":"登录成功","module":"admin","role":"admin","timestamp":"2026-05-06T04:51:30.170Z","username":"admin"}
+{"app":"qq-farm-bot","level":"info","message":"admin panel started","module":"admin","port":3007,"timestamp":"2026-05-06T04:56:49.009Z","url":"http://localhost:3007"}
+{"app":"qq-farm-bot","cardInfo":"none","level":"info","message":"登录检查","module":"admin","role":"admin","timestamp":"2026-05-06T04:58:10.594Z","username":"admin"}
+{"app":"qq-farm-bot","ip":"127.0.0.1","level":"info","message":"登录成功","module":"admin","role":"admin","timestamp":"2026-05-06T04:58:10.595Z","username":"admin"}
+{"app":"qq-farm-bot","level":"info","message":"admin panel started","module":"admin","port":3007,"timestamp":"2026-05-06T05:12:05.606Z","url":"http://localhost:3007"}
+{"app":"qq-farm-bot","cardInfo":"none","level":"info","message":"登录检查","module":"admin","role":"admin","timestamp":"2026-05-06T05:13:50.898Z","username":"admin"}
+{"app":"qq-farm-bot","ip":"127.0.0.1","level":"info","message":"登录成功","module":"admin","role":"admin","timestamp":"2026-05-06T05:13:50.899Z","username":"admin"}
+{"app":"qq-farm-bot","level":"info","message":"admin panel started","module":"admin","port":3007,"timestamp":"2026-05-06T05:15:54.603Z","url":"http://localhost:3007"}
+{"app":"qq-farm-bot","cardInfo":"none","level":"info","message":"Login check","module":"admin","role":"admin","timestamp":"2026-05-06T05:16:17.732Z","username":"admin"}
+{"app":"qq-farm-bot","ip":"127.0.0.1","level":"info","message":"Login successful","module":"admin","role":"admin","timestamp":"2026-05-06T05:16:17.733Z","username":"admin"}
+{"app":"qq-farm-bot","level":"info","message":"admin panel started","module":"admin","port":3007,"timestamp":"2026-05-06T05:18:14.982Z","url":"http://localhost:3007"}
+{"app":"qq-farm-bot","cardInfo":"none","level":"info","message":"Login check","module":"admin","role":"admin","timestamp":"2026-05-06T05:18:28.248Z","username":"admin"}
+{"app":"qq-farm-bot","ip":"127.0.0.1","level":"info","message":"Login successful","module":"admin","role":"admin","timestamp":"2026-05-06T05:18:28.249Z","username":"admin"}
+{"accountId":"1","accountName":"账号1","app":"qq-farm-bot","level":"info","message":"正在启动账号: 账号1","module":"runtime","tag":"系统","timestamp":"2026-05-06T05:18:37.042Z"}
+{"app":"qq-farm-bot","level":"info","message":"正在加载 Protobuf 定义...","module":"system","tag":"系统","timestamp":"2026-05-06T05:18:38.064Z"}
+{"app":"qq-farm-bot","level":"info","message":"Protobuf 定义加载完成","module":"system","tag":"系统","timestamp":"2026-05-06T05:18:38.117Z"}
+{"app":"qq-farm-bot","level":"info","message":"正在连接服务器...","module":"system","tag":"系统","timestamp":"2026-05-06T05:18:38.118Z"}
+{"app":"qq-farm-bot","level":"info","message":"登录成功: 小人勿扰 (Lv9)","module":"system","tag":"系统","timestamp":"2026-05-06T05:18:38.504Z"}
+{"app":"qq-farm-bot","level":"info","message":"当前为 QQ 环境，跳过邀请码处理（仅微信支持）","module":"system","tag":"系统","timestamp":"2026-05-06T05:18:38.579Z"}
+{"accountId":"1","accountName":"账号1","app":"qq-farm-bot","level":"info","message":"已同步账号昵称: None -> 小人勿扰","module":"runtime","tag":"系统","timestamp":"2026-05-06T05:18:38.591Z"}
+{"app":"qq-farm-bot","event":"email_rewards","level":"info","message":"今日暂无可领取邮箱奖励","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:18:38.638Z"}
+{"app":"qq-farm-bot","event":"daily_share","level":"info","message":"今日分享奖励已领取","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:18:38.768Z"}
+{"app":"qq-farm-bot","event":"month_card_gift","level":"info","message":"今日暂无可领取月卡礼包","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:18:38.813Z"}
+{"app":"qq-farm-bot","event":"mall_free_gifts","level":"info","message":"本次未成功领取免费礼包","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:18:38.900Z"}
+{"app":"qq-farm-bot","event":"vip_daily_gift","level":"info","message":"今日暂无可领取会员礼包","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:18:38.943Z"}
+{"addedFromVisitors":3,"app":"qq-farm-bot","event":"访客补充好友GID","level":"info","message":"已从最近访客自动补充 3 个 GID，当前已知好友 GID 共 3 个","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:18:58.643Z","totalKnownGids":3}
+{"app":"qq-farm-bot","count":1,"event":"开始批量帮助","level":"info","message":"开始批量帮助，共 1 个好友需要帮助","module":"friend","tag":"好友","timestamp":"2026-05-06T05:18:58.697Z"}
+{"app":"qq-farm-bot","event":"批量帮助开始","friendName":"小羊","index":1,"level":"info","message":"批量帮助第 1/1 个好友: 小羊","module":"friend","tag":"好友","timestamp":"2026-05-06T05:18:58.698Z","total":1}
+{"app":"qq-farm-bot","event":"批量帮助完成","friendName":"小羊","index":1,"level":"info","message":"批量帮助第 1 个好友完成: 小羊","module":"friend","tag":"好友","timestamp":"2026-05-06T05:18:58.825Z"}
+{"app":"qq-farm-bot","event":"批量帮助结束","level":"info","message":"批量帮助循环结束","module":"friend","tag":"好友","timestamp":"2026-05-06T05:18:59.615Z"}
+{"app":"qq-farm-bot","count":9,"event":"收获作物","landIds":[1,2,3,4,5,6,7,8,9],"level":"info","message":"收获完成 9 块土地","module":"farm","result":"ok","tag":"农场","timestamp":"2026-05-06T05:19:03.679Z"}
+{"app":"qq-farm-bot","count":9,"event":"铲除植物","level":"info","message":"已铲除 9 块 (1,2,3,4,5,6,7,8,9)","module":"farm","result":"ok","tag":"农场","timestamp":"2026-05-06T05:19:04.830Z"}
+{"app":"qq-farm-bot","event":"选择种子","level":"info","message":"最佳种子: 鲜姜 (20066) 价格=223金币 生长1小时40分","module":"warehouse","price":223,"seedId":20066,"tag":"仓库","timestamp":"2026-05-06T05:19:04.885Z"}
+{"app":"qq-farm-bot","cost":2007,"count":9,"event":"购买种子","level":"info","message":"已购买 鲜姜种子 x9, 花费 2007 金币","module":"warehouse","result":"ok","seedId":20066,"tag":"仓库","timestamp":"2026-05-06T05:19:04.928Z"}
+{"app":"qq-farm-bot","count":9,"event":"种植种子","level":"info","message":"已在 9 块地种植 (1,2,3,4,5,6,7,8,9)","module":"farm","occupiedCount":9,"result":"ok","seedId":20066,"tag":"农场","timestamp":"2026-05-06T05:19:05.744Z"}
+{"app":"qq-farm-bot","count":9,"event":"常规施肥","landTypes":["gold","black","red","normal"],"level":"info","message":"常规施肥：已为 9/9 块地施普通化肥（范围: 金土地、黑土地、红土地、普通土地）","module":"farm","reason":"normal","result":"ok","tag":"农场","timestamp":"2026-05-06T05:19:06.613Z","type":"normal"}
+{"actions":["收获9","种植9"],"app":"qq-farm-bot","event":"农场循环","level":"info","message":"[收:9 长:0] → 收获9/种植9","module":"farm","opType":"all","tag":"农场","timestamp":"2026-05-06T05:19:06.736Z"}
+{"app":"qq-farm-bot","count":1,"event":"开始批量帮助","level":"info","message":"开始批量帮助，共 1 个好友需要帮助","module":"friend","tag":"好友","timestamp":"2026-05-06T05:19:20.659Z"}
+{"app":"qq-farm-bot","event":"批量帮助开始","friendName":"小羊","index":1,"level":"info","message":"批量帮助第 1/1 个好友: 小羊","module":"friend","tag":"好友","timestamp":"2026-05-06T05:19:20.659Z","total":1}
+{"actions":["虫1","水2"],"app":"qq-farm-bot","event":"帮助好友","friendGid":1041264317,"friendName":"小羊","level":"info","message":"小羊: 虫1/水2","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:19:22.495Z"}
+{"app":"qq-farm-bot","event":"批量帮助完成","friendName":"小羊","index":1,"level":"info","message":"批量帮助第 1 个好友完成: 小羊","module":"friend","tag":"好友","timestamp":"2026-05-06T05:19:22.535Z"}
+{"app":"qq-farm-bot","event":"批量帮助结束","level":"info","message":"批量帮助循环结束","module":"friend","tag":"好友","timestamp":"2026-05-06T05:19:23.136Z"}
+{"app":"qq-farm-bot","event":"好友巡查循环","level":"info","message":"巡查完成 → 除虫1/浇水2","module":"friend","result":"ok","summary":["除虫1","浇水2"],"tag":"好友","timestamp":"2026-05-06T05:19:23.137Z","visited":1}
+{"app":"qq-farm-bot","event":"获取好友列表","level":"info","message":"开始获取好友列表","module":"friend","tag":"好友","timestamp":"2026-05-06T05:20:41.445Z"}
+{"app":"qq-farm-bot","event":"获取好友列表","level":"info","message":"开始获取好友列表","module":"friend","tag":"好友","timestamp":"2026-05-06T05:20:41.446Z"}
+{"app":"qq-farm-bot","count":2,"event":"获取好友列表","level":"info","message":"获取好友列表成功，共 2 位好友","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:20:41.492Z"}
+{"app":"qq-farm-bot","count":2,"event":"获取好友列表","level":"info","message":"获取好友列表成功，共 2 位好友","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:20:41.493Z"}
+{"app":"qq-farm-bot","event":"获取好友列表","level":"info","message":"开始获取好友列表","module":"friend","tag":"好友","timestamp":"2026-05-06T05:20:47.964Z"}
+{"app":"qq-farm-bot","count":2,"event":"获取好友列表","level":"info","message":"获取好友列表成功，共 2 位好友","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:20:48.048Z"}
+{"app":"qq-farm-bot","level":"info","message":"admin panel started","module":"admin","port":3007,"timestamp":"2026-05-06T05:21:07.800Z","url":"http://localhost:3007"}
+{"app":"qq-farm-bot","level":"info","message":"admin panel started","module":"admin","port":3007,"timestamp":"2026-05-06T05:21:45.842Z","url":"http://localhost:3007"}
+{"app":"qq-farm-bot","cardInfo":"none","level":"info","message":"Login check","module":"admin","role":"admin","timestamp":"2026-05-06T05:21:50.459Z","username":"admin"}
+{"app":"qq-farm-bot","ip":"127.0.0.1","level":"info","message":"Login successful","module":"admin","role":"admin","timestamp":"2026-05-06T05:21:50.460Z","username":"admin"}
+{"accountId":"1","accountName":"账号1","app":"qq-farm-bot","level":"info","message":"正在启动账号: 账号1","module":"runtime","tag":"系统","timestamp":"2026-05-06T05:21:58.649Z"}
+{"app":"qq-farm-bot","level":"info","message":"正在加载 Protobuf 定义...","module":"system","tag":"系统","timestamp":"2026-05-06T05:21:59.643Z"}
+{"app":"qq-farm-bot","level":"info","message":"Protobuf 定义加载完成","module":"system","tag":"系统","timestamp":"2026-05-06T05:21:59.690Z"}
+{"app":"qq-farm-bot","level":"info","message":"正在连接服务器...","module":"system","tag":"系统","timestamp":"2026-05-06T05:21:59.691Z"}
+{"app":"qq-farm-bot","level":"info","message":"登录成功: 小人勿扰 (Lv9)","module":"system","tag":"系统","timestamp":"2026-05-06T05:22:00.066Z"}
+{"app":"qq-farm-bot","level":"info","message":"当前为 QQ 环境，跳过邀请码处理（仅微信支持）","module":"system","tag":"系统","timestamp":"2026-05-06T05:22:00.155Z"}
+{"accountId":"1","accountName":"账号1","app":"qq-farm-bot","level":"info","message":"已同步账号昵称: None -> 小人勿扰","module":"runtime","tag":"系统","timestamp":"2026-05-06T05:22:00.168Z"}
+{"app":"qq-farm-bot","event":"email_rewards","level":"info","message":"今日暂无可领取邮箱奖励","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:22:00.213Z"}
+{"app":"qq-farm-bot","event":"daily_share","level":"info","message":"今日分享奖励已领取","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:22:00.344Z"}
+{"app":"qq-farm-bot","event":"month_card_gift","level":"info","message":"今日暂无可领取月卡礼包","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:22:00.390Z"}
+{"app":"qq-farm-bot","event":"mall_free_gifts","level":"info","message":"本次未成功领取免费礼包","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:22:00.481Z"}
+{"app":"qq-farm-bot","event":"vip_daily_gift","level":"info","message":"今日暂无可领取会员礼包","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:22:00.525Z"}
+{"app":"qq-farm-bot","count":1,"event":"开始批量帮助","level":"info","message":"开始批量帮助，共 1 个好友需要帮助","module":"friend","tag":"好友","timestamp":"2026-05-06T05:22:24.205Z"}
+{"app":"qq-farm-bot","event":"批量帮助开始","friendName":"小羊","index":1,"level":"info","message":"批量帮助第 1/1 个好友: 小羊","module":"friend","tag":"好友","timestamp":"2026-05-06T05:22:24.205Z","total":1}
+{"actions":["水1"],"app":"qq-farm-bot","event":"帮助好友","friendGid":1041264317,"friendName":"小羊","level":"info","message":"小羊: 水1","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:22:25.340Z"}
+{"app":"qq-farm-bot","event":"批量帮助完成","friendName":"小羊","index":1,"level":"info","message":"批量帮助第 1 个好友完成: 小羊","module":"friend","tag":"好友","timestamp":"2026-05-06T05:22:25.383Z"}
+{"app":"qq-farm-bot","event":"批量帮助结束","level":"info","message":"批量帮助循环结束","module":"friend","tag":"好友","timestamp":"2026-05-06T05:22:26.036Z"}
+{"app":"qq-farm-bot","event":"好友巡查循环","level":"info","message":"巡查完成 → 浇水1","module":"friend","result":"ok","summary":["浇水1"],"tag":"好友","timestamp":"2026-05-06T05:22:26.037Z","visited":1}
+{"app":"qq-farm-bot","event":"获取好友列表","level":"info","message":"开始获取好友列表","module":"friend","tag":"好友","timestamp":"2026-05-06T05:22:56.005Z"}
+{"app":"qq-farm-bot","event":"获取好友列表","level":"info","message":"开始获取好友列表","module":"friend","tag":"好友","timestamp":"2026-05-06T05:22:56.007Z"}
+{"app":"qq-farm-bot","count":2,"event":"获取好友列表","level":"info","message":"获取好友列表成功，共 2 位好友","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:22:56.051Z"}
+{"app":"qq-farm-bot","count":2,"event":"获取好友列表","level":"info","message":"获取好友列表成功，共 2 位好友","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:22:56.053Z"}
+{"app":"qq-farm-bot","level":"info","message":"admin panel started","module":"admin","port":3007,"timestamp":"2026-05-06T05:23:24.769Z","url":"http://localhost:3007"}
+{"app":"qq-farm-bot","cardInfo":"none","level":"info","message":"Login check","module":"admin","role":"admin","timestamp":"2026-05-06T05:23:29.747Z","username":"admin"}
+{"app":"qq-farm-bot","ip":"127.0.0.1","level":"info","message":"Login successful","module":"admin","role":"admin","timestamp":"2026-05-06T05:23:29.748Z","username":"admin"}
+{"accountId":"1","accountName":"账号1","app":"qq-farm-bot","level":"info","message":"正在启动账号: 账号1","module":"runtime","tag":"系统","timestamp":"2026-05-06T05:23:34.169Z"}
+{"app":"qq-farm-bot","level":"info","message":"正在加载 Protobuf 定义...","module":"system","tag":"系统","timestamp":"2026-05-06T05:23:35.280Z"}
+{"app":"qq-farm-bot","level":"info","message":"Protobuf 定义加载完成","module":"system","tag":"系统","timestamp":"2026-05-06T05:23:35.334Z"}
+{"app":"qq-farm-bot","level":"info","message":"正在连接服务器...","module":"system","tag":"系统","timestamp":"2026-05-06T05:23:35.334Z"}
+{"app":"qq-farm-bot","level":"warn","message":"[WS] 错误: Unexpected server response: 400","module":"system","tag":"系统","timestamp":"2026-05-06T05:23:35.595Z"}
+{"app":"qq-farm-bot","level":"info","message":"连接被拒绝，可能需要更新 Code","module":"system","tag":"系统","timestamp":"2026-05-06T05:23:35.595Z"}
+{"app":"qq-farm-bot","event":"购买化肥计时器","level":"info","message":"化肥自动购买检测定时器已停止","module":"farm","result":"stop","tag":"农场","timestamp":"2026-05-06T05:24:32.406Z"}
+{"accountId":"1","accountName":"账号1","app":"qq-farm-bot","level":"info","message":"账号 账号1 进程退出 (code=0, signal=none)","module":"runtime","runtimeMode":"thread","tag":"系统","timestamp":"2026-05-06T05:24:32.411Z"}
+{"accountId":"1","accountName":"","app":"qq-farm-bot","level":"info","message":"正在启动账号: ","module":"runtime","tag":"系统","timestamp":"2026-05-06T05:24:32.411Z"}
+{"app":"qq-farm-bot","level":"info","message":"正在加载 Protobuf 定义...","module":"system","tag":"系统","timestamp":"2026-05-06T05:24:33.509Z"}
+{"app":"qq-farm-bot","level":"info","message":"Protobuf 定义加载完成","module":"system","tag":"系统","timestamp":"2026-05-06T05:24:33.571Z"}
+{"app":"qq-farm-bot","level":"info","message":"正在连接服务器...","module":"system","tag":"系统","timestamp":"2026-05-06T05:24:33.571Z"}
+{"app":"qq-farm-bot","level":"info","message":"登录成功: 小人勿扰 (Lv9)","module":"system","tag":"系统","timestamp":"2026-05-06T05:24:33.944Z"}
+{"app":"qq-farm-bot","level":"info","message":"当前为 QQ 环境，跳过邀请码处理（仅微信支持）","module":"system","tag":"系统","timestamp":"2026-05-06T05:24:34.017Z"}
+{"accountId":"1","accountName":"","app":"qq-farm-bot","level":"info","message":"已同步账号昵称: None -> 小人勿扰","module":"runtime","tag":"系统","timestamp":"2026-05-06T05:24:34.024Z"}
+{"app":"qq-farm-bot","event":"email_rewards","level":"info","message":"今日暂无可领取邮箱奖励","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:24:34.066Z"}
+{"app":"qq-farm-bot","event":"daily_share","level":"info","message":"今日分享奖励已领取","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:24:34.186Z"}
+{"app":"qq-farm-bot","event":"month_card_gift","level":"info","message":"今日暂无可领取月卡礼包","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:24:34.228Z"}
+{"app":"qq-farm-bot","event":"mall_free_gifts","level":"info","message":"本次未成功领取免费礼包","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:24:34.309Z"}
+{"app":"qq-farm-bot","event":"vip_daily_gift","level":"info","message":"今日暂无可领取会员礼包","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:24:34.350Z"}
+{"app":"qq-farm-bot","count":1,"event":"开始批量帮助","level":"info","message":"开始批量帮助，共 1 个好友需要帮助","module":"friend","tag":"好友","timestamp":"2026-05-06T05:24:55.122Z"}
+{"app":"qq-farm-bot","event":"批量帮助开始","friendName":"小羊","index":1,"level":"info","message":"批量帮助第 1/1 个好友: 小羊","module":"friend","tag":"好友","timestamp":"2026-05-06T05:24:55.123Z","total":1}
+{"app":"qq-farm-bot","event":"批量帮助完成","friendName":"小羊","index":1,"level":"info","message":"批量帮助第 1 个好友完成: 小羊","module":"friend","tag":"好友","timestamp":"2026-05-06T05:24:55.234Z"}
+{"app":"qq-farm-bot","event":"批量帮助结束","level":"info","message":"批量帮助循环结束","module":"friend","tag":"好友","timestamp":"2026-05-06T05:24:56.000Z"}
+{"actions":["浇水1"],"app":"qq-farm-bot","event":"农场循环","level":"info","message":"[水:1 长:9] → 浇水1","module":"farm","opType":"all","tag":"农场","timestamp":"2026-05-06T05:24:57.190Z"}
+{"app":"qq-farm-bot","count":1,"event":"开始批量帮助","level":"info","message":"开始批量帮助，共 1 个好友需要帮助","module":"friend","tag":"好友","timestamp":"2026-05-06T05:25:18.043Z"}
+{"app":"qq-farm-bot","event":"批量帮助开始","friendName":"小羊","index":1,"level":"info","message":"批量帮助第 1/1 个好友: 小羊","module":"friend","tag":"好友","timestamp":"2026-05-06T05:25:18.044Z","total":1}
+{"actions":["草1"],"app":"qq-farm-bot","event":"帮助好友","friendGid":1041264317,"friendName":"小羊","level":"info","message":"小羊: 草1","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:25:19.074Z"}
+{"app":"qq-farm-bot","event":"批量帮助完成","friendName":"小羊","index":1,"level":"info","message":"批量帮助第 1 个好友完成: 小羊","module":"friend","tag":"好友","timestamp":"2026-05-06T05:25:19.112Z"}
+{"app":"qq-farm-bot","event":"批量帮助结束","level":"info","message":"批量帮助循环结束","module":"friend","tag":"好友","timestamp":"2026-05-06T05:25:19.891Z"}
+{"app":"qq-farm-bot","event":"好友巡查循环","level":"info","message":"巡查完成 → 除草1","module":"friend","result":"ok","summary":["除草1"],"tag":"好友","timestamp":"2026-05-06T05:25:19.891Z","visited":1}
+{"app":"qq-farm-bot","level":"info","message":"admin panel started","module":"admin","port":3007,"timestamp":"2026-05-06T05:26:49.758Z","url":"http://localhost:3007"}
+{"app":"qq-farm-bot","cardInfo":"none","level":"info","message":"Login check","module":"admin","role":"admin","timestamp":"2026-05-06T05:27:11.099Z","username":"admin"}
+{"app":"qq-farm-bot","ip":"127.0.0.1","level":"info","message":"Login successful","module":"admin","role":"admin","timestamp":"2026-05-06T05:27:11.100Z","username":"admin"}
+{"accountId":"1","accountName":"","app":"qq-farm-bot","level":"info","message":"正在启动账号: ","module":"runtime","tag":"系统","timestamp":"2026-05-06T05:27:16.920Z"}
+{"app":"qq-farm-bot","level":"info","message":"正在加载 Protobuf 定义...","module":"system","tag":"系统","timestamp":"2026-05-06T05:27:18.040Z"}
+{"app":"qq-farm-bot","level":"info","message":"Protobuf 定义加载完成","module":"system","tag":"系统","timestamp":"2026-05-06T05:27:18.091Z"}
+{"app":"qq-farm-bot","level":"info","message":"正在连接服务器...","module":"system","tag":"系统","timestamp":"2026-05-06T05:27:18.091Z"}
+{"app":"qq-farm-bot","level":"info","message":"登录成功: 小人勿扰 (Lv9)","module":"system","tag":"系统","timestamp":"2026-05-06T05:27:18.467Z"}
+{"app":"qq-farm-bot","level":"info","message":"当前为 QQ 环境，跳过邀请码处理（仅微信支持）","module":"system","tag":"系统","timestamp":"2026-05-06T05:27:18.541Z"}
+{"accountId":"1","accountName":"","app":"qq-farm-bot","level":"info","message":"已同步账号昵称: None -> 小人勿扰","module":"runtime","tag":"系统","timestamp":"2026-05-06T05:27:18.551Z"}
+{"app":"qq-farm-bot","event":"email_rewards","level":"info","message":"今日暂无可领取邮箱奖励","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:27:18.594Z"}
+{"app":"qq-farm-bot","event":"daily_share","level":"info","message":"今日分享奖励已领取","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:27:18.719Z"}
+{"app":"qq-farm-bot","event":"month_card_gift","level":"info","message":"今日暂无可领取月卡礼包","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:27:18.762Z"}
+{"app":"qq-farm-bot","event":"mall_free_gifts","level":"info","message":"本次未成功领取免费礼包","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:27:18.844Z"}
+{"app":"qq-farm-bot","event":"vip_daily_gift","level":"info","message":"今日暂无可领取会员礼包","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:27:18.884Z"}
+{"app":"qq-farm-bot","event":"获取好友列表","level":"info","message":"开始获取好友列表","module":"friend","tag":"好友","timestamp":"2026-05-06T05:27:26.785Z"}
+{"app":"qq-farm-bot","event":"获取好友列表","level":"info","message":"开始获取好友列表","module":"friend","tag":"好友","timestamp":"2026-05-06T05:27:26.788Z"}
+{"app":"qq-farm-bot","event":"好友列表接口","level":"warn","message":"GetAll 接口获取好友失败: gamepb.friendpb.FriendService.GetAll 错误: code=1000020 请求参数错误，尝试备用方法","method":"GetAll","module":"friend","result":"error","tag":"好友","timestamp":"2026-05-06T05:27:26.826Z"}
+{"app":"qq-farm-bot","event":"好友列表接口","level":"warn","message":"GetAll 接口获取好友失败: gamepb.friendpb.FriendService.GetAll 错误: code=1000020 请求参数错误，尝试备用方法","method":"GetAll","module":"friend","result":"error","tag":"好友","timestamp":"2026-05-06T05:27:26.827Z"}
+{"app":"qq-farm-bot","count":2,"event":"获取好友列表","level":"info","message":"获取好友列表成功，共 2 位好友","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:27:26.920Z"}
+{"app":"qq-farm-bot","count":2,"event":"获取好友列表","level":"info","message":"获取好友列表成功，共 2 位好友","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:27:26.921Z"}
+{"app":"qq-farm-bot","event":"好友列表接口","level":"warn","message":"GetAll 接口获取好友失败: gamepb.friendpb.FriendService.GetAll 错误: code=1000020 请求参数错误，尝试备用方法","method":"GetAll","module":"friend","result":"error","tag":"好友","timestamp":"2026-05-06T05:27:40.585Z"}
+{"app":"qq-farm-bot","count":1,"event":"开始批量帮助","level":"info","message":"开始批量帮助，共 1 个好友需要帮助","module":"friend","tag":"好友","timestamp":"2026-05-06T05:27:40.627Z"}
+{"app":"qq-farm-bot","event":"批量帮助开始","friendName":"小羊","index":1,"level":"info","message":"批量帮助第 1/1 个好友: 小羊","module":"friend","tag":"好友","timestamp":"2026-05-06T05:27:40.627Z","total":1}
+{"actions":["草1","水1"],"app":"qq-farm-bot","event":"帮助好友","friendGid":1041264317,"friendName":"小羊","level":"info","message":"小羊: 草1/水1","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:27:42.621Z"}
+{"app":"qq-farm-bot","event":"批量帮助完成","friendName":"小羊","index":1,"level":"info","message":"批量帮助第 1 个好友完成: 小羊","module":"friend","tag":"好友","timestamp":"2026-05-06T05:27:42.661Z"}
+{"app":"qq-farm-bot","event":"批量帮助结束","level":"info","message":"批量帮助循环结束","module":"friend","tag":"好友","timestamp":"2026-05-06T05:27:43.295Z"}
+{"app":"qq-farm-bot","event":"好友巡查循环","level":"info","message":"巡查完成 → 除草1/浇水1","module":"friend","result":"ok","summary":["除草1","浇水1"],"tag":"好友","timestamp":"2026-05-06T05:27:43.296Z","visited":1}
+{"app":"qq-farm-bot","event":"好友列表接口","level":"warn","message":"GetAll 接口获取好友失败: gamepb.friendpb.FriendService.GetAll 错误: code=1000020 请求参数错误，尝试备用方法","method":"GetAll","module":"friend","result":"error","tag":"好友","timestamp":"2026-05-06T05:27:44.340Z"}
+{"app":"qq-farm-bot","event":"好友列表接口","level":"warn","message":"GetAll 接口获取好友失败: gamepb.friendpb.FriendService.GetAll 错误: code=1000020 请求参数错误，尝试备用方法","method":"GetAll","module":"friend","result":"error","tag":"好友","timestamp":"2026-05-06T05:28:04.427Z"}
+{"app":"qq-farm-bot","event":"好友列表接口","level":"warn","message":"GetAll 接口获取好友失败: gamepb.friendpb.FriendService.GetAll 错误: code=1000020 请求参数错误，尝试备用方法","method":"GetAll","module":"friend","result":"error","tag":"好友","timestamp":"2026-05-06T05:28:06.333Z"}
+{"app":"qq-farm-bot","event":"好友列表接口","level":"warn","message":"GetAll 接口获取好友失败: gamepb.friendpb.FriendService.GetAll 错误: code=1000020 请求参数错误，尝试备用方法","method":"GetAll","module":"friend","result":"error","tag":"好友","timestamp":"2026-05-06T05:28:27.516Z"}
+{"app":"qq-farm-bot","event":"好友列表接口","level":"warn","message":"GetAll 接口获取好友失败: gamepb.friendpb.FriendService.GetAll 错误: code=1000020 请求参数错误，尝试备用方法","method":"GetAll","module":"friend","result":"error","tag":"好友","timestamp":"2026-05-06T05:28:31.413Z"}
+{"app":"qq-farm-bot","event":"好友列表接口","level":"warn","message":"GetAll 接口获取好友失败: gamepb.friendpb.FriendService.GetAll 错误: code=1000020 请求参数错误，尝试备用方法","method":"GetAll","module":"friend","result":"error","tag":"好友","timestamp":"2026-05-06T05:28:51.490Z"}
+{"app":"qq-farm-bot","event":"好友列表接口","level":"warn","message":"GetAll 接口获取好友失败: gamepb.friendpb.FriendService.GetAll 错误: code=1000020 请求参数错误，尝试备用方法","method":"GetAll","module":"friend","result":"error","tag":"好友","timestamp":"2026-05-06T05:28:52.594Z"}
+{"app":"qq-farm-bot","event":"好友列表接口","level":"warn","message":"GetAll 接口获取好友失败: gamepb.friendpb.FriendService.GetAll 错误: code=1000020 请求参数错误，尝试备用方法","method":"GetAll","module":"friend","result":"error","tag":"好友","timestamp":"2026-05-06T05:29:14.569Z"}
+{"app":"qq-farm-bot","event":"好友列表接口","level":"warn","message":"GetAll 接口获取好友失败: gamepb.friendpb.FriendService.GetAll 错误: code=1000020 请求参数错误，尝试备用方法","method":"GetAll","module":"friend","result":"error","tag":"好友","timestamp":"2026-05-06T05:29:16.674Z"}
+{"app":"qq-farm-bot","level":"info","message":"admin panel started","module":"admin","port":3007,"timestamp":"2026-05-06T05:29:26.718Z","url":"http://localhost:3007"}
+{"app":"qq-farm-bot","cardInfo":"none","level":"info","message":"Login check","module":"admin","role":"admin","timestamp":"2026-05-06T05:29:29.306Z","username":"admin"}
+{"app":"qq-farm-bot","ip":"127.0.0.1","level":"info","message":"Login successful","module":"admin","role":"admin","timestamp":"2026-05-06T05:29:29.307Z","username":"admin"}
+{"accountId":"1","accountName":"","app":"qq-farm-bot","level":"info","message":"正在启动账号: ","module":"runtime","tag":"系统","timestamp":"2026-05-06T05:29:37.744Z"}
+{"app":"qq-farm-bot","level":"info","message":"正在加载 Protobuf 定义...","module":"system","tag":"系统","timestamp":"2026-05-06T05:29:38.818Z"}
+{"app":"qq-farm-bot","level":"info","message":"Protobuf 定义加载完成","module":"system","tag":"系统","timestamp":"2026-05-06T05:29:38.869Z"}
+{"app":"qq-farm-bot","level":"info","message":"正在连接服务器...","module":"system","tag":"系统","timestamp":"2026-05-06T05:29:38.869Z"}
+{"app":"qq-farm-bot","level":"warn","message":"[WS] 错误: Unexpected server response: 400","module":"system","tag":"系统","timestamp":"2026-05-06T05:29:39.189Z"}
+{"app":"qq-farm-bot","level":"info","message":"连接被拒绝，可能需要更新 Code","module":"system","tag":"系统","timestamp":"2026-05-06T05:29:39.190Z"}
+{"app":"qq-farm-bot","event":"购买化肥计时器","level":"info","message":"化肥自动购买检测定时器已停止","module":"farm","result":"stop","tag":"农场","timestamp":"2026-05-06T05:30:25.197Z"}
+{"accountId":"1","accountName":"","app":"qq-farm-bot","level":"info","message":"账号  进程退出 (code=0, signal=none)","module":"runtime","runtimeMode":"thread","tag":"系统","timestamp":"2026-05-06T05:30:25.201Z"}
+{"accountId":"1","accountName":"","app":"qq-farm-bot","level":"info","message":"正在启动账号: ","module":"runtime","tag":"系统","timestamp":"2026-05-06T05:30:25.202Z"}
+{"app":"qq-farm-bot","level":"info","message":"正在加载 Protobuf 定义...","module":"system","tag":"系统","timestamp":"2026-05-06T05:30:26.330Z"}
+{"app":"qq-farm-bot","level":"info","message":"Protobuf 定义加载完成","module":"system","tag":"系统","timestamp":"2026-05-06T05:30:26.378Z"}
+{"app":"qq-farm-bot","level":"info","message":"正在连接服务器...","module":"system","tag":"系统","timestamp":"2026-05-06T05:30:26.379Z"}
+{"app":"qq-farm-bot","level":"info","message":"登录成功: 小人勿扰 (Lv9)","module":"system","tag":"系统","timestamp":"2026-05-06T05:30:26.717Z"}
+{"app":"qq-farm-bot","level":"info","message":"当前为 QQ 环境，跳过邀请码处理（仅微信支持）","module":"system","tag":"系统","timestamp":"2026-05-06T05:30:26.792Z"}
+{"accountId":"1","accountName":"","app":"qq-farm-bot","level":"info","message":"已同步账号昵称: None -> 小人勿扰","module":"runtime","tag":"系统","timestamp":"2026-05-06T05:30:26.802Z"}
+{"app":"qq-farm-bot","event":"email_rewards","level":"info","message":"今日暂无可领取邮箱奖励","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:30:26.847Z"}
+{"app":"qq-farm-bot","event":"daily_share","level":"info","message":"今日分享奖励已领取","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:30:26.970Z"}
+{"app":"qq-farm-bot","event":"month_card_gift","level":"info","message":"今日暂无可领取月卡礼包","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:30:27.011Z"}
+{"app":"qq-farm-bot","event":"mall_free_gifts","level":"info","message":"本次未成功领取免费礼包","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:30:27.095Z"}
+{"app":"qq-farm-bot","event":"vip_daily_gift","level":"info","message":"今日暂无可领取会员礼包","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:30:27.136Z"}
+{"app":"qq-farm-bot","event":"获取好友列表","level":"info","message":"开始获取好友列表","module":"friend","tag":"好友","timestamp":"2026-05-06T05:30:41.608Z"}
+{"app":"qq-farm-bot","event":"获取好友列表","level":"info","message":"开始获取好友列表","module":"friend","tag":"好友","timestamp":"2026-05-06T05:30:41.612Z"}
+{"app":"qq-farm-bot","count":1,"event":"好友列表接口","level":"info","message":"通过 SyncAll 接口获取到 1 个 QQ 好友","method":"SyncAll","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:30:41.652Z"}
+{"app":"qq-farm-bot","count":0,"event":"获取好友列表","level":"info","message":"获取好友列表成功，共 0 位好友","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:30:41.653Z"}
+{"app":"qq-farm-bot","count":1,"event":"好友列表接口","level":"info","message":"通过 SyncAll 接口获取到 1 个 QQ 好友","method":"SyncAll","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:30:41.653Z"}
+{"app":"qq-farm-bot","count":0,"event":"获取好友列表","level":"info","message":"获取好友列表成功，共 0 位好友","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:30:41.654Z"}
+{"app":"qq-farm-bot","count":1,"event":"好友列表接口","level":"info","message":"通过 SyncAll 接口获取到 1 个 QQ 好友","method":"SyncAll","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:30:46.836Z"}
+{"app":"qq-farm-bot","count":1,"event":"好友列表接口","level":"info","message":"通过 SyncAll 接口获取到 1 个 QQ 好友","method":"SyncAll","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:30:51.834Z"}
+{"app":"qq-farm-bot","count":1,"event":"好友列表接口","level":"info","message":"通过 SyncAll 接口获取到 1 个 QQ 好友","method":"SyncAll","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:31:07.879Z"}
+{"app":"qq-farm-bot","count":1,"event":"好友列表接口","level":"info","message":"通过 SyncAll 接口获取到 1 个 QQ 好友","method":"SyncAll","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:31:14.875Z"}
+{"app":"qq-farm-bot","count":1,"event":"好友列表接口","level":"info","message":"通过 SyncAll 接口获取到 1 个 QQ 好友","method":"SyncAll","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:31:30.921Z"}
+{"app":"qq-farm-bot","count":1,"event":"好友列表接口","level":"info","message":"通过 SyncAll 接口获取到 1 个 QQ 好友","method":"SyncAll","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:31:35.634Z"}
+{"app":"qq-farm-bot","count":1,"event":"好友列表接口","level":"info","message":"通过 SyncAll 接口获取到 1 个 QQ 好友","method":"SyncAll","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:31:51.959Z"}
+{"app":"qq-farm-bot","count":1,"event":"好友列表接口","level":"info","message":"通过 SyncAll 接口获取到 1 个 QQ 好友","method":"SyncAll","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:31:58.673Z"}
+{"app":"qq-farm-bot","count":1,"event":"好友列表接口","level":"info","message":"通过 SyncAll 接口获取到 1 个 QQ 好友","method":"SyncAll","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:32:15.001Z"}
+{"app":"qq-farm-bot","count":1,"event":"好友列表接口","level":"info","message":"通过 SyncAll 接口获取到 1 个 QQ 好友","method":"SyncAll","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:32:23.712Z"}
+{"app":"qq-farm-bot","count":1,"event":"好友列表接口","level":"info","message":"通过 SyncAll 接口获取到 1 个 QQ 好友","method":"SyncAll","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:32:38.040Z"}
+{"app":"qq-farm-bot","count":1,"event":"好友列表接口","level":"info","message":"通过 SyncAll 接口获取到 1 个 QQ 好友","method":"SyncAll","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:32:44.751Z"}
+{"app":"qq-farm-bot","count":1,"event":"好友列表接口","level":"info","message":"通过 SyncAll 接口获取到 1 个 QQ 好友","method":"SyncAll","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:33:02.079Z"}
+{"app":"qq-farm-bot","count":1,"event":"好友列表接口","level":"info","message":"通过 SyncAll 接口获取到 1 个 QQ 好友","method":"SyncAll","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:33:07.790Z"}
+{"app":"qq-farm-bot","count":1,"event":"好友列表接口","level":"info","message":"通过 SyncAll 接口获取到 1 个 QQ 好友","method":"SyncAll","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:33:26.118Z"}
+{"app":"qq-farm-bot","count":1,"event":"好友列表接口","level":"info","message":"通过 SyncAll 接口获取到 1 个 QQ 好友","method":"SyncAll","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:33:31.829Z"}
+{"app":"qq-farm-bot","level":"info","message":"admin panel started","module":"admin","port":3007,"timestamp":"2026-05-06T05:34:37.290Z","url":"http://localhost:3007"}
+{"app":"qq-farm-bot","cardInfo":"none","level":"info","message":"Login check","module":"admin","role":"admin","timestamp":"2026-05-06T05:34:42.697Z","username":"admin"}
+{"app":"qq-farm-bot","ip":"127.0.0.1","level":"info","message":"Login successful","module":"admin","role":"admin","timestamp":"2026-05-06T05:34:42.698Z","username":"admin"}
+{"accountId":"1","accountName":"","app":"qq-farm-bot","level":"info","message":"正在启动账号: ","module":"runtime","tag":"系统","timestamp":"2026-05-06T05:34:51.882Z"}
+{"app":"qq-farm-bot","level":"info","message":"正在加载 Protobuf 定义...","module":"system","tag":"系统","timestamp":"2026-05-06T05:34:52.969Z"}
+{"app":"qq-farm-bot","level":"info","message":"Protobuf 定义加载完成","module":"system","tag":"系统","timestamp":"2026-05-06T05:34:53.020Z"}
+{"app":"qq-farm-bot","level":"info","message":"正在连接服务器...","module":"system","tag":"系统","timestamp":"2026-05-06T05:34:53.020Z"}
+{"app":"qq-farm-bot","level":"info","message":"登录成功: 小人勿扰 (Lv9)","module":"system","tag":"系统","timestamp":"2026-05-06T05:34:53.396Z"}
+{"app":"qq-farm-bot","level":"info","message":"当前为 QQ 环境，跳过邀请码处理（仅微信支持）","module":"system","tag":"系统","timestamp":"2026-05-06T05:34:53.470Z"}
+{"accountId":"1","accountName":"","app":"qq-farm-bot","level":"info","message":"已同步账号昵称: None -> 小人勿扰","module":"runtime","tag":"系统","timestamp":"2026-05-06T05:34:53.478Z"}
+{"app":"qq-farm-bot","event":"email_rewards","level":"info","message":"今日暂无可领取邮箱奖励","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:34:53.522Z"}
+{"app":"qq-farm-bot","event":"daily_share","level":"info","message":"今日分享奖励已领取","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:34:53.644Z"}
+{"app":"qq-farm-bot","event":"month_card_gift","level":"info","message":"今日暂无可领取月卡礼包","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:34:53.687Z"}
+{"app":"qq-farm-bot","event":"mall_free_gifts","level":"info","message":"本次未成功领取免费礼包","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:34:53.769Z"}
+{"app":"qq-farm-bot","event":"vip_daily_gift","level":"info","message":"今日暂无可领取会员礼包","module":"task","result":"none","tag":"任务","timestamp":"2026-05-06T05:34:53.810Z"}
+{"app":"qq-farm-bot","event":"获取好友列表","level":"info","message":"开始获取好友列表","module":"friend","tag":"好友","timestamp":"2026-05-06T05:35:08.301Z"}
+{"app":"qq-farm-bot","event":"获取好友列表","level":"info","message":"开始获取好友列表","module":"friend","tag":"好友","timestamp":"2026-05-06T05:35:08.375Z"}
+{"app":"qq-farm-bot","count":2,"event":"获取好友列表","level":"info","message":"获取好友列表成功，共 2 位好友","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:35:08.407Z"}
+{"app":"qq-farm-bot","count":2,"event":"获取好友列表","level":"info","message":"获取好友列表成功，共 2 位好友","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:35:08.416Z"}
+{"app":"qq-farm-bot","count":5,"event":"收获作物","landIds":[1,2,3,4,5],"level":"info","message":"收获完成 5 块土地","module":"farm","result":"ok","tag":"农场","timestamp":"2026-05-06T05:36:31.787Z"}
+{"app":"qq-farm-bot","count":5,"event":"铲除植物","level":"info","message":"已铲除 5 块 (1,2,3,4,5)","module":"farm","result":"ok","tag":"农场","timestamp":"2026-05-06T05:36:32.835Z"}
+{"app":"qq-farm-bot","event":"选择种子","level":"info","message":"最佳种子: 土豆 (20005) 价格=268金币 生长2小时","module":"warehouse","price":268,"seedId":20005,"tag":"仓库","timestamp":"2026-05-06T05:36:32.881Z"}
+{"app":"qq-farm-bot","cost":1340,"count":5,"event":"购买种子","level":"info","message":"已购买 土豆种子 x5, 花费 1340 金币","module":"warehouse","result":"ok","seedId":20005,"tag":"仓库","timestamp":"2026-05-06T05:36:32.921Z"}
+{"app":"qq-farm-bot","count":5,"event":"种植种子","level":"info","message":"已在 5 块地种植 (1,2,3,4,5)","module":"farm","occupiedCount":5,"result":"ok","seedId":20005,"tag":"农场","timestamp":"2026-05-06T05:36:33.365Z"}
+{"app":"qq-farm-bot","count":5,"event":"常规施肥","landTypes":["gold","black","red","normal"],"level":"info","message":"常规施肥：已为 5/5 块地施普通化肥（范围: 金土地、黑土地、红土地、普通土地）","module":"farm","reason":"normal","result":"ok","tag":"农场","timestamp":"2026-05-06T05:36:33.844Z","type":"normal"}
+{"actions":["收获5","种植5"],"app":"qq-farm-bot","event":"农场循环","level":"info","message":"[收:5 长:4] → 收获5/种植5","module":"farm","opType":"all","tag":"农场","timestamp":"2026-05-06T05:36:33.959Z"}
+{"app":"qq-farm-bot","count":32,"event":"常规施肥","landTypes":["gold","black","red","normal"],"level":"info","message":"常规施肥：有机化肥循环施肥完成，共施 32 次（范围: 金土地、黑土地、红土地、普通土地）","module":"farm","reason":"normal","result":"ok","tag":"农场","timestamp":"2026-05-06T05:36:43.788Z","type":"organic"}
+{"app":"qq-farm-bot","count":4,"event":"收获作物","landIds":[6,7,8,9],"level":"info","message":"收获完成 4 块土地","module":"farm","result":"ok","tag":"农场","timestamp":"2026-05-06T05:36:59.150Z"}
+{"app":"qq-farm-bot","count":4,"event":"铲除植物","level":"info","message":"已铲除 4 块 (6,7,8,9)","module":"farm","result":"ok","tag":"农场","timestamp":"2026-05-06T05:37:00.392Z"}
+{"app":"qq-farm-bot","event":"选择种子","level":"info","message":"最佳种子: 土豆 (20005) 价格=268金币 生长2小时","module":"warehouse","price":268,"seedId":20005,"tag":"仓库","timestamp":"2026-05-06T05:37:00.434Z"}
+{"app":"qq-farm-bot","cost":1072,"count":4,"event":"购买种子","level":"info","message":"已购买 土豆种子 x4, 花费 1072 金币","module":"warehouse","result":"ok","seedId":20005,"tag":"仓库","timestamp":"2026-05-06T05:37:00.473Z"}
+{"app":"qq-farm-bot","count":4,"event":"种植种子","level":"info","message":"已在 4 块地种植 (6,7,8,9)","module":"farm","occupiedCount":4,"result":"ok","seedId":20005,"tag":"农场","timestamp":"2026-05-06T05:37:00.827Z"}
+{"app":"qq-farm-bot","count":4,"event":"常规施肥","landTypes":["gold","black","red","normal"],"level":"info","message":"常规施肥：已为 4/4 块地施普通化肥（范围: 金土地、黑土地、红土地、普通土地）","module":"farm","reason":"normal","result":"ok","tag":"农场","timestamp":"2026-05-06T05:37:01.217Z","type":"normal"}
+{"actions":["收获4","种植4"],"app":"qq-farm-bot","event":"农场循环","level":"info","message":"[收:4 长:5] → 收获4/种植4","module":"farm","opType":"all","tag":"农场","timestamp":"2026-05-06T05:37:01.332Z"}
+{"app":"qq-farm-bot","count":1,"event":"开始批量帮助","level":"info","message":"开始批量帮助，共 1 个好友需要帮助","module":"friend","tag":"好友","timestamp":"2026-05-06T05:37:13.832Z"}
+{"app":"qq-farm-bot","event":"批量帮助开始","friendName":"小羊","index":1,"level":"info","message":"批量帮助第 1/1 个好友: 小羊","module":"friend","tag":"好友","timestamp":"2026-05-06T05:37:13.832Z","total":1}
+{"actions":["水1"],"app":"qq-farm-bot","event":"帮助好友","friendGid":1041264317,"friendName":"小羊","level":"info","message":"小羊: 水1","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:37:20.566Z"}
+{"app":"qq-farm-bot","event":"批量帮助完成","friendName":"小羊","index":1,"level":"info","message":"批量帮助第 1 个好友完成: 小羊","module":"friend","tag":"好友","timestamp":"2026-05-06T05:37:20.605Z"}
+{"app":"qq-farm-bot","event":"批量帮助结束","level":"info","message":"批量帮助循环结束","module":"friend","tag":"好友","timestamp":"2026-05-06T05:37:21.340Z"}
+{"app":"qq-farm-bot","event":"好友巡查循环","level":"info","message":"巡查完成 → 浇水1","module":"friend","result":"ok","summary":["浇水1"],"tag":"好友","timestamp":"2026-05-06T05:37:21.340Z","visited":1}
+{"app":"qq-farm-bot","count":1,"event":"开始批量帮助","level":"info","message":"开始批量帮助，共 1 个好友需要帮助","module":"friend","tag":"好友","timestamp":"2026-05-06T05:42:32.929Z"}
+{"app":"qq-farm-bot","event":"批量帮助开始","friendName":"小羊","index":1,"level":"info","message":"批量帮助第 1/1 个好友: 小羊","module":"friend","tag":"好友","timestamp":"2026-05-06T05:42:32.929Z","total":1}
+{"actions":["水1"],"app":"qq-farm-bot","event":"帮助好友","friendGid":1041264317,"friendName":"小羊","level":"info","message":"小羊: 水1","module":"friend","result":"ok","tag":"好友","timestamp":"2026-05-06T05:42:40.051Z"}
+{"app":"qq-farm-bot","event":"批量帮助完成","friendName":"小羊","index":1,"level":"info","message":"批量帮助第 1 个好友完成: 小羊","module":"friend","tag":"好友","timestamp":"2026-05-06T05:42:40.089Z"}
+{"app":"qq-farm-bot","event":"批量帮助结束","level":"info","message":"批量帮助循环结束","module":"friend","tag":"好友","timestamp":"2026-05-06T05:42:40.814Z"}
+{"app":"qq-farm-bot","event":"好友巡查循环","level":"info","message":"巡查完成 → 浇水1","module":"friend","result":"ok","summary":["浇水1"],"tag":"好友","timestamp":"2026-05-06T05:42:40.814Z","visited":1}

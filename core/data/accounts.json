@@ -1,0 +1,19 @@
+{
+  "accounts": [
+    {
+      "id": "1",
+      "name": "",
+      "code": "ab2b42c5356cb3c62e98f37a8e2bd8a1",
+      "platform": "qq",
+      "uin": "",
+      "qq": "",
+      "avatar": "",
+      "username": "admin",
+      "createdAt": 1778044717024,
+      "updatedAt": 1778045693474,
+      "nick": "小人勿扰",
+      "loginType": "manual"
+    }
+  ],
+  "nextId": 2
+}

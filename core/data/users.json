@@ -1,0 +1,10 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "password": "f865aa4cdbdc162158125718bc31921d9373cacefc8d5cba89eca04dca8ea5f4:2a3a9a511198fb56814a22093ab9ad746df41a7cf0bf487bdad55dae2af738c40fbc13cc49c760f8896424417e5bcec385b20a71220f2940a3d3d74a6f1967c5",
+      "role": "admin",
+      "createdAt": 1778042347039
+    }
+  ]
+}
